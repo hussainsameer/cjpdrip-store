@@ -3,7 +3,7 @@
 **Last updated:** 23 May 2026
 **Live at:** [cjpdrip.store](https://cjpdrip.store)
 **Repo:** github.com/hussainsameer/cjpdrip-store
-**Owner:** Sayyad Sameer Hussain (`hussainzsameer@gmail.com`, +91 70664 57710)
+**Owner:** Sayyad Sameer Hussain (contact details in the private owner notes — not in this repo)
 
 ---
 
@@ -17,8 +17,8 @@
 
 ### Payments — LIVE MODE
 - **Razorpay account:** activated, KYC done
-- **Live keys:** `rzp_live_Ss2kJXGsndWfEa` (Key ID) + secret in Vercel env vars
-- **Webhook:** `https://cjpdrip.store/api/webhook`, secret `cjp_whk_8f3c9a2b7e1d4f6c5a8b9d2e3f4a5b6c`, events: `payment.captured / payment.failed / order.paid`
+- **Live keys:** Key ID in Vercel env `NEXT_PUBLIC_RAZORPAY_KEY_ID`, secret in `RAZORPAY_KEY_SECRET`
+- **Webhook:** `https://cjpdrip.store/api/webhook`, secret in Vercel env `RAZORPAY_WEBHOOK_SECRET`, events: `payment.captured / payment.failed / order.paid`
 - **Settlement balance:** small balance accumulated from test orders
 - **Donate link:** `razorpay.me/@cjpdrip` (separate from store checkout)
 
@@ -47,7 +47,7 @@
 ### Integrations
 - **Google Search Console:** verified (HTML file `googlec0b9874e9650431e.html`), sitemap submitted
 - **Bing Webmaster:** imported from GSC
-- **Google Sheet capture:** all form submissions land in [CJP Drip — Members Sheet](https://docs.google.com/spreadsheets/d/13Hlbn_5fjNndfnFdIu5soH0Qup5ij_3N2-R7MWwWv7g/edit)
+- **Google Sheet capture:** all form submissions land in the "CJP Drip — Members" Sheet (URL in the private owner notes — not in this repo)
   - Apps Script Web App URL stored in Vercel env `GOOGLE_SHEET_WEBHOOK_URL`
   - Columns: Timestamp, Name, Email, City, Reason, Source, Phone, Address, State, Pincode, Amount, Order ID, Payment ID
   - Sources distinguished: `join-page`, `artist-application`, `prediction-vote`, `order-paid`
@@ -119,12 +119,14 @@ M:\CJP\cjp-shop-extracted\cjp-shop\
 
 ## 🔑 Vercel environment variables (set, redeploy if changed)
 
+**Never paste real values into this file — it is committed to a public repo.** Read them from the Vercel dashboard (Project → Settings → Environment Variables).
+
 | Name | Value | Notes |
 |------|-------|-------|
-| `NEXT_PUBLIC_RAZORPAY_KEY_ID` | `rzp_live_Ss2kJXGsndWfEa` | Public, embedded in checkout |
-| `RAZORPAY_KEY_SECRET` | (private, in Vercel only) | Used by /api/razorpay |
-| `RAZORPAY_WEBHOOK_SECRET` | `cjp_whk_8f3c9a2b7e1d4f6c5a8b9d2e3f4a5b6c` | Validates webhook payloads |
-| `GOOGLE_SHEET_WEBHOOK_URL` | `https://script.google.com/macros/s/AKfycbzvCmPABrNlFDm6pSoTQCcwEX7Bc0e-RbayTCtBTklOTjw4e__rXsnPcI3_CSKA_0LQoQ/exec` | Members Sheet endpoint |
+| `NEXT_PUBLIC_RAZORPAY_KEY_ID` | (in Vercel only) | Public, embedded in checkout |
+| `RAZORPAY_KEY_SECRET` | (in Vercel only) | Used by /api/razorpay |
+| `RAZORPAY_WEBHOOK_SECRET` | (in Vercel only) | Validates webhook payloads |
+| `GOOGLE_SHEET_WEBHOOK_URL` | (in Vercel only) | Members Sheet endpoint — treat as a secret, the deployment accepts anonymous POSTs |
 
 ---
 
@@ -162,7 +164,7 @@ M:\CJP\cjp-shop-extracted\cjp-shop\
 
 1. **Indian flag content** — strict rule: NO saffron/white/green stripes, NO Ashoka Chakra, NO national symbols. Any AI-generated content must be checked. Three products were pulled for this reason.
 2. **Party symbol confusion** — AAP = broom 🧹. We replaced the broom cockroach with a smartphone-holding cockroach. Don't reintroduce broom/jhadu imagery.
-3. **API key exposure** — the Gemini key `AIzaSyCPEYBlQr_OHZtryT2WMjPHN0fyzVfmmFU` was used during the session. Burn it after launch — go to AI Studio → Delete key → regenerate.
+3. **API key exposure** — a Gemini key was committed to this file and is public in git history; treat it as compromised and rotate (AI Studio → Delete key → regenerate). Keep the replacement in the local shell env `GEMINI_API_KEY` only, never in this file.
 4. **Gemini's text spelling** — ~30% of generated mockups misspell "COCKROACHES". Visual QA needed before pushing to production. Already happened with "COSCRRICHES".
 5. **Plan limits** — Anthropic 5-hour limit hit ~94% during this session. May need to switch to fresh chat or different model variant.
 
