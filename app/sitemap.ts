@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/predict',
     '/news',
     '/cart',
-    '/checkout',
     '/contact',
     '/shipping',
     '/refunds',

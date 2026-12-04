@@ -4,7 +4,6 @@ import { CartProvider } from '@/components/CartProvider';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import CockroachCursor from '@/components/CockroachCursor';
-import DonateButton from '@/components/DonateButton';
 import RoachPopups from '@/components/RoachPopups';
 
 export const metadata: Metadata = {
@@ -53,12 +52,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Nav />
           {children}
           <Footer />
-          <DonateButton />
           <RoachPopups />
           <CockroachCursor />
         </CartProvider>
-        {/* Razorpay checkout script loaded globally so it's ready on checkout page */}
-        <script src="https://checkout.razorpay.com/v1/checkout.js" async />
       </body>
     </html>
   );
