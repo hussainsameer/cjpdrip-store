@@ -49031,5 +49031,25 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3J4SVBpazJPaE1hWS1aNE9BZUZibDNNUGctNlZ6Wi12XzNzMlJ2UVpIMTg3ak9CblU4VkNYNXVJZUFpdnVTS1BUcVVGT08teEdiQTltWlBZOGs5N3pNN21yVTJnX0hPTlFKTmlaY2xOZVEzU01CX1F0aUZobTIycUJkLXNNdkRoMkF1YmQ5eEFBLWI3Y3N4VmhwUk1CQUJuNVhjMDk0NGpXOExqVDB1b0JDNUpGRFc2c2ZLRzZHZWRtb3JINEpkb3FXbmhGNXNYZHfSAdcBQVVfeXFMTkp1a05kZFk4Q1hyTExrNHRVaTFQSkhYeXJwSFRzUDQ4TE5fWjdibzBqNm1tejhmNDdhcnZFQWZfaEthQ3FVeTVvb2pjSWo3dFU0bV9uRkkwWC1Dc1JHcFNkTDhiTXh4ZEdWSmYzMHBuUzA1QjJtMUpCSFNIMjByMHYwN1RSTDlITE9iVWtrOXJ1MTdQRFZraVA1RU9TczZmR3Rlc0RLTkVZcUNTemNYQXBaTWNOdHFUR19McmU0RDY0ZktBQno4OExTdF9Fd3dSWGZKQ1p4Mmc?oc=5",
     external: true,
   },
+    {
+    id: "cjp-to-join-ongoing-protest-against-proposed-vadhvan-mega-po",
+    date: "2026-12-20",
+    source: "The New Indian Express",
+    sourceType: 'press',
+    title: "CJP to join ongoing protest against proposed Vadhvan mega port project in Palghar - The New Indian Express",
+    blurb: "Read the full story on The New Indian Express.",
+    url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLUxidXZ3LVUxQkJuMG0tdVU0dFlubl95anB6TzM4SE9HeDloTG40bTFhM1daa21CWVozNFZZRi1vaUxKZWlDTFprZVpyX1E2ZmZBT2tISXJzbDRHR09oR2pYbmVJc2tEczdqQmJRc1Nldl9BNkVtME11ZlNXVXV0S2pPMlR6bEh0UWZxbHlYdEp1OWhDRDIwdTh3a3I2YUFpeV94WlcwM0ZWSUc2SzhWNEFqS2xyT25pQ0lYM1J0QlZybzJuUFJMZnFVb1NXV0pGdnNmMVpyMURyVTNnVHfSAesBQVVfeXFMT1BRZzc4V3BFT0dhd1J2Szh3NmV0Y0g2YWhmNEpyRDJEXzUyNU9lQ3ZRUU5VTnNNVWRrMDN4Z0dTUnl4WGJsR0xGcXZLN0w2UHJJaTdnbkdFZ1hrUUdRdHhRZjhEQm1VZXdSSm4wcVMwcHpJeWM2OE5UXzlrYjVRMkQzNWFBZVFPZkRsSEFtenlYZXItdHo5ZUhpQU1jOGdzM0t6cXFPX1NsOUpBWFg1ZTY2SjB4eDY0SzNUTzJQcVRBYWlWLXd4NmY4NXpsNXpzM1lGRHNIZ00tdUJVZk1wTzZJaDFMS1lqM28xMA?oc=5",
+    external: true,
+  },
+  {
+    id: "cjp-says-it-will-take-part-in-ongoing-stir-against-proposed-",
+    date: "2026-12-20",
+    source: "ETV Bharat",
+    sourceType: 'press',
+    title: "CJP Says It Will Take Part In Ongoing Stir Against Proposed Vadhvan Mega Port In Palghar - ETV Bharat",
+    blurb: "Read the full story on ETV Bharat.",
+    url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUEVDOHYxTnkxMzJqRWxtQWFpczNjTjZrZFBES2VHaFc2WDdBU05uRjJ0LUNMZ2ctLV95dE8zTFg4QzBkYTFDbGtTN2M0WnVXQVhkc2k5M1F5V1hUcmtld01GM0I0ZFp1Z3ZTRTV5a1pKY2FsNDdUWWhGWlA0c1NPZldoNG5XT0prWWNyZFlEMFdhb3BsaUg0c3Q4VDExTHZwT1k4VXlocnZxVEY0NEpsVnNjV0otVTNtdTZvLUl2NTNobnlmWTdnUmZuU2xENS11aTVVTNIB2gFBVV95cUxQTTdwZ1pPOVpQX2xnTkEzUE05cFpaM1VscUw0dVNBRnVfOFkydFBfaUdfQ1pFMFlaNTluWENKT1JTQ0k5dC1EbzVrczBjSElER2VwY01CRG9KMHF5NHpVVEpWYzA0aXhoakxGQTJGN3c4UW1pODFsV3pIdkpqTWxYMDYteUd2eG9XVWJGXzdPdXNtVmpMS0VBQjdaTUpNRDdLZUhhMW5EOE9VMnk3NkNBOEFmc1EtbTdIeW8wem05TEpDNGJRLTlCMzhQUFdEM1ltNHBJMjRqYm1Hdw?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
