@@ -49021,5 +49021,15 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNQy1xQWZMSlMzYmtuWG9PZmliQ2stc1duaWZPeHhRd1U4cUZwaW1sem0tbDJSLWVRdW9jNUFNSnk4b2ZJQ0VqdEZaSnpaQ3RIYk02aFpZRUQyMUMxZ0hsOWprRFBpMHc4d2I2djlKU3FYSlBPS0JnVk4tQk5QNVl4WDNHTnkwXzgweVJ2NVRUQnZHZU1USW8ydklneFUyZw?oc=5",
     external: true,
   },
+    {
+    id: "sir-constitution-amendment-bill-exposed-pm-modi-bjp-cjp-lead",
+    date: "2026-12-20",
+    source: "Deccan Chronicle",
+    sourceType: 'press',
+    title: "SIR, Constitution Amendment Bill Exposed PM Modi, BJP: CJP Leader Saurav Das - Deccan Chronicle",
+    blurb: "Read the full story on Deccan Chronicle.",
+    url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3J4SVBpazJPaE1hWS1aNE9BZUZibDNNUGctNlZ6Wi12XzNzMlJ2UVpIMTg3ak9CblU4VkNYNXVJZUFpdnVTS1BUcVVGT08teEdiQTltWlBZOGs5N3pNN21yVTJnX0hPTlFKTmlaY2xOZVEzU01CX1F0aUZobTIycUJkLXNNdkRoMkF1YmQ5eEFBLWI3Y3N4VmhwUk1CQUJuNVhjMDk0NGpXOExqVDB1b0JDNUpGRFc2c2ZLRzZHZWRtb3JINEpkb3FXbmhGNXNYZHfSAdcBQVVfeXFMTkp1a05kZFk4Q1hyTExrNHRVaTFQSkhYeXJwSFRzUDQ4TE5fWjdibzBqNm1tejhmNDdhcnZFQWZfaEthQ3FVeTVvb2pjSWo3dFU0bV9uRkkwWC1Dc1JHcFNkTDhiTXh4ZEdWSmYzMHBuUzA1QjJtMUpCSFNIMjByMHYwN1RSTDlITE9iVWtrOXJ1MTdQRFZraVA1RU9TczZmR3Rlc0RLTkVZcUNTemNYQXBaTWNOdHFUR19McmU0RDY0ZktBQno4OExTdF9Fd3dSWGZKQ1p4Mmc?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
