@@ -49111,5 +49111,15 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHNyeTBiWXJEdXhkbzFweXB3TDVTbnVZa3BtR0p3akJhUDM1cjVnSXRpTW95Z2hlOHBJQnRaNkpqQmtLMElxbVhCYzhRUS15Mk1vb1ZMSWtucHkzRmJJOTd1TXBsbXNlN1N0UVd0d2pSeGZTN09EWUNnZVRCNXRaR0k2cXZFMjVfYUFLZkxkMkpINTJ0bF9hMXZKaUxxUk12a3J0UjgweVZNZURxUnYwaG1WRWpmRmRhbEk1YnpBWdIBzAFBVV95cUxOd0YxTV85SnI1UmFocGd5RW1Nel8yd0lYVER2S2tkNFkxdTVEcTh4MEtMeW9GcDZmQzlmTG11M1B5RnUzeTU1cTQ4Z3dXRHVlVXcyYmV3V2QzeEc1a292VWt2UTZ0OUtYeWdpUWZHUVN0VkN0eU4wNEhMTHY3NEtkZmNtU2dseks2WWY2MjhSblhyZEtIc1FzRjcxYTl1WE9LTUhxcTZSeEkwdlZRZnlLRE9iaVJLLVVUMWNQTVJ4X29nQXdTSW1jV19FR2Q?oc=5",
     external: true,
   },
+    {
+    id: "dipke-did-nothing-mumbai-mirror",
+    date: "2026-12-21",
+    source: "Mumbai Mirror",
+    sourceType: 'press',
+    title: "‘DIPKE DID NOTHING’ - Mumbai Mirror",
+    blurb: "Read the full story on Mumbai Mirror.",
+    url: "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVW93dDVJMUtPYmszOFVQbHF1b0xiM0FBZkthdm9UTUc4bjdDbW95VnFQOXpJRUhaMFBEOVNVSEVRa1gxZm14bHJFR3RtMUhXUWdLZHplUmN0djF1UVVFSlRoWVJIRE1uVEE3NVM5V1FCVmhU?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
