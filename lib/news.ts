@@ -49421,5 +49421,15 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaW40RG13cWtuZnJQdTVjMFdTeUg0NnpIMEZGR0J1QzBPbkhocHQzU0N4Y21UaXIwc1JMWjhKRDNxdWVlaWNKX254c0dtNXBjVUdZOEVkVXl1WUJWNGk4bWRmazBUcFZqbkp5SWZNcFBadl84RWpuTTVUQjFsUnJLNnZDM0laay1EaEw5VmRWcHgyZHpBaEpjRGZZYzV0djhScTRIWnNfSXlzYWN3WHdXZzU0ejQyQmp3eVZlY1JUcXRqU3hTb1hqZXg4XzEtR3F2M2xEbWZEclU?oc=5",
     external: true,
   },
+    {
+    id: "cjp-founder-abhijeet-dipke-granted-conditional-bail-must-sig",
+    date: "2026-10-17",
+    source: "The News Minute",
+    sourceType: 'press',
+    title: "CJP founder Abhijeet Dipke granted conditional bail, must sign peace bond - The News Minute",
+    blurb: "Read the full story on The News Minute.",
+    url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZENnWUowX3dKdG5mcFhURk8ydEs4ejZCTW1YT0dqUkpCRDd5eDBoOXVHNldxb2ZDUzhEeEhhcjllVzVKcUlmZUMyU1lDVEdoaDkwMFdBLXpmQTF4ZXdyaHpRZzk4WWRwaUtZMWx6N3QwVjlGMTNZaE1lYURYWTBNVFFCTUd5bFhYOEZZSkhHRGgwOWkyS1FrX09jQkdQamdXMmhPbGFjdzBCaHc?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
