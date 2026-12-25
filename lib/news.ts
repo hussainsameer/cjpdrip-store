@@ -49461,5 +49461,25 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LcVByeHhYcjlKV0FUd0hrcUtJQjNjUDhfZG1XX3hTX3BTdGpYbGhiNXp6ZURTUngyYnE1NnkyYWpwbVpx?oc=5",
     external: true,
   },
+    {
+    id: "why-target-single-party-delhi-hc-on-plea-seeking-probe-into--2",
+    date: "2026-12-09",
+    source: "The Indian Express",
+    sourceType: 'press',
+    title: "‘Why target single party?’: Delhi HC on plea seeking probe into CJP, AISA funding - The Indian Express",
+    blurb: "Read the full story on The Indian Express.",
+    url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVGhuVUpUVm0tWWpnX1F5MUxpYjdVbC05T2VkSGlPaHB5VTFxY1FhWDhsU3RHUm9nb05kbjFhc2xYU1E4OUc1YzdfbWhzZnp4aV9pWFZpc3VBMlRMRlB2UTBaTUx0emt2S0lsY3FGX295cFg5VFA5MlMxMnZmUTlVcnpPTDFNNklPZ2g5UC03NXEyWVpxYXVMbjVUcEl3WHBuOTc2Vm9yNld3b1RoRWp2VlpTQVN2RVh5R1NFR1Q4cThiNkNxemZweVc3Qk1Ua1h3UmxYSUdB?oc=5",
+    external: true,
+  },
+  {
+    id: "licensable-picture-cockroach-janata-party-resumes-protest-at",
+    date: "2026-12-16",
+    source: "Reuters Connect",
+    sourceType: 'press',
+    title: "Licensable picture: Cockroach Janata Party Resumes Protest At Jantar Mantar - Reuters Connect",
+    blurb: "Read the full story on Reuters Connect.",
+    url: "https://news.google.com/rss/articles/CBMi1wJBVV95cUxONV9ZdHRhVGV1MTdoTVR0aEJIRWhPZ2xkcFRDc21yUjJ5azdKN1Rydm1nUDBNeEtZb0pfQUZNc2hxR0JXMHI5bXM2UFJZY1Jwb1pEVlE2a295ME9HdVA1NEUtdTlSdDFJbmE3NmRiY09Xb3JvRVVnLVNmNHplNmJIb0k2akhWWGlZOEhfaFlsSWU1TjYtZmQyc1Zja2xZeUwtbHIxSmhQU0RkOTNYcVhNSE83SVNSRHV2VEkyTF9lMmxSUk1wZEZxYXpRaWpqWkpIWE1hMU5IZlRRcXE4SGVUdWZTWjl0SmJLeGhYamlPemhGa2NnM1g3SzNyQzM4Q0lXY0tsV0c5SnVzYVN0eElNWm9IOW5iMW5PLTFfNDhMNWVVUXd2aG9wWE5LSi1fZ1JnMVlfSXozQzFlSldvNzI3Z0EtRlJDSU9YZ29aY1FQRHVSbDJvWGtj?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
