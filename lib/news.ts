@@ -49651,5 +49651,25 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkQzVXdYaEUzSV81Y1VKTmVta2EzZm16bUM4OVlmMkcybVFFcWJRemZ6NmJ5Y2g4R2EzaWdmYjltUzg5c09kclZaZHE4UGdkby0wZC0yVmo1Wl9FUUlUZnQzVGlTcXd6OXFNVWdvX21VeWJnd0V0S2J6ZFoyaDZPaFN1QXd2bUVsLXpydTh0RnJ3ZmJsdXJXdG1kcnZyRGhfYkx6M0JTcXFGNjNLRm13dVR2Q0c0YU9OSnVv0gHAAUFVX3lxTE9VbWc3ZFk2aTBIV0hLNjhzNFBlaXVZVF9IMkN3ZnZpa3dBWldOT1c4MV9FRlRHVmloQWZ0VVVyNHNITjRsdy1BSEhKaWJEMmpRX18zSm1vclpZRk9FNHZEejRjZVRyNFdnbDRuYXdvRGtFd3RtSmlEWXRHTXdWUlpoUlRoUm1wZFR4OTlQSWdpVnF1ZVpHWXFua1RTX1NvalRYcVBQRzZqVVJVS1R1ZFFDaVlFTWtRNUwyN0J3cHF4UA?oc=5",
     external: true,
   },
+    {
+    id: "yearender-2026-top-10-political-winners-and-losers-and-don-t",
+    date: "2026-12-27",
+    source: "The Times of India",
+    sourceType: 'press',
+    title: "Yearender 2026: Top 10 political winners and losers - and don't forget the cockroaches - The Times of India",
+    blurb: "Read the full story on The Times of India.",
+    url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFJDeTVCMDlCT2xUWnQ2MjdvNmFvNTdiWmg1NUN4eFdYYzVseksyRVplM3I3YjRSN1IxdjJHOHhJTmZfRFVrWGc2RlVzR3Z6QUNYbWJxT09EbVpXb0w1eXduYy1lOXVtcXVIeWN3d2hXRnQ3YW9aaUFwVjRXbTVNaGhoMmpNYzBVbFFqcmlvbTJXem1oYmRISGlNaC0wNXdaNlJWRkVrX2ZmOUpDUjN5SlJTRlFWaF9hVXppMzM2anM4QWhvRkd6Q0FoNm40cXRuUnV4RXYxbF9VZkJUeGxYUGtPT1I?oc=5",
+    external: true,
+  },
+  {
+    id: "why-label-indian-youth-as-pakistani-cockroach-party-reacts-t-2",
+    date: "2026-05-24",
+    source: "India Today",
+    sourceType: 'press',
+    title: "Why label Indian youth as Pakistani? Cockroach party reacts to minister's post - India Today",
+    blurb: "Read the full story on India Today.",
+    url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcGFvd085RVVmZk5oRXgtdlJGX2pHRWFOZXY5S3hvdnVmOU5rd1pyaVhmQ1hTaTFfNHA3US1DLVJuMlRwYzBTLTRWUXhqYTM4Q2hidTF0Q0hXUDRxb1pib2ZsMHQ2R21vTnptc21kMXZwVUdRN0h2X2p2WXdxYjZrTGR5aFhndFR4THp6bTNPdlhQX1ZrWVN2bmExM3h1VExXcjU4X0JLb2ZoaFNXZlg1S3ZyTllKaWZQVFFuWTVLWjl1V3BkMlJMQkdLLV9nNnFPY2c?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
