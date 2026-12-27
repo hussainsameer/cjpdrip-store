@@ -49641,5 +49641,15 @@ export const NEWS_ITEMS: NewsItem[] = [
     url: "https://news.google.com/rss/articles/CBMimANBVV95cUxQVml0TW9PX0o3WmRlcnZ5c0F5VnVuOEpoWlN3d0gwSVJta0JIWm5feExtcjFsZF9FUmxYZzhaUTRlSVA0VEh2RXBZd3JvdTFMLUZyallZbVZRQTdiSDVzUmtXWkEzLUxMRW5mdFVFTDM0dVVHTHBRUnhrWG5JUWlaOEd0MHZfLUxSWFZPelNmMjBjNzg3d1N1MVgxaElkVG1DeThqRHFScE8wOThOS3M1WkZwZ0I0V2l6NlBoMVdnd3lPelJ3aHg1cENIdVh1WkFONm9HWWNzVThHQ1lGOGtWS2drV1pINlNzbHhqbGRhUGhDeXBWelBxaVg5Ul8ybTJzM3BNYTVIUFlMMV9tZ0hKSm5sUlBOYkVQZGVqbEFrRHFZdjlndFhtdVktc3BrT1hVck5lS3pJTnVXY0c1aHE4cDNDNE5mbWx1ZmhNYzZZX0tIM1lrNU5tOC1HTnlSS3MxSUZVTExBYnk4OXc2UHJMWjQ0SjhEUjVJd2xwOWtHYjAxOHNQVzFqX2M4UkdnNVdKbzVoTFJMejc?oc=5",
     external: true,
   },
+    {
+    id: "modi-is-the-biggest-coward-india-has-seen-unfortunate-he-is--2",
+    date: "2026-10-19",
+    source: "TheWire.in",
+    sourceType: 'press',
+    title: "Modi is the Biggest Coward India Has Seen, Unfortunate He is PM: Abhijeet Dipke - TheWire.in",
+    blurb: "Read the full story on TheWire.in.",
+    url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkQzVXdYaEUzSV81Y1VKTmVta2EzZm16bUM4OVlmMkcybVFFcWJRemZ6NmJ5Y2g4R2EzaWdmYjltUzg5c09kclZaZHE4UGdkby0wZC0yVmo1Wl9FUUlUZnQzVGlTcXd6OXFNVWdvX21VeWJnd0V0S2J6ZFoyaDZPaFN1QXd2bUVsLXpydTh0RnJ3ZmJsdXJXdG1kcnZyRGhfYkx6M0JTcXFGNjNLRm13dVR2Q0c0YU9OSnVv0gHAAUFVX3lxTE9VbWc3ZFk2aTBIV0hLNjhzNFBlaXVZVF9IMkN3ZnZpa3dBWldOT1c4MV9FRlRHVmloQWZ0VVVyNHNITjRsdy1BSEhKaWJEMmpRX18zSm1vclpZRk9FNHZEejRjZVRyNFdnbDRuYXdvRGtFd3RtSmlEWXRHTXdWUlpoUlRoUm1wZFR4OTlQSWdpVnF1ZVpHWXFua1RTX1NvalRYcVBQRzZqVVJVS1R1ZFFDaVlFTWtRNUwyN0J3cHF4UA?oc=5",
+    external: true,
+  },
   // AUTO_NEWS_BELOW — the bot appends new items here. Do not remove this marker.
 ];
